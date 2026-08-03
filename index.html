@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Stigl</title>
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <meta charset="UTF-8">
+        <meta name="description" content="Stigl - low level software engineer with focus on 3D graphics, operating systems, mazes, embedded programming and unconventional hardware">
+        <meta name="keywords" content="Software Engineer, Developer, C++">
+        <meta name="author" content="stigl-cc">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    </head>
+    <body>
+
+        <div id="theme_switcher" class="theme_switcher">Theme</div>
+
+        <!-- Main title -->
+        <div class="section">
+            <h1 class="name_header">Stigl</h1>
+            <p class="under_name_header">Systems/Backend developer</p>
+            <div class="scroll_button_container">
+                <button id="bio_scroll" class="scroll_button">
+                    <img alt="arrow that scrolls to the next area" class="arrow" src="rsc/arrow.png">
+                </button>
+            </div>
+        </div>
+
+        <div id="spacer_for_bio"></div>
+
+        <!-- Description and links -->
+        <div class="section">
+            <p class="info_and_links section_title">Info & Links</p>
+            <div class="description">
+                <div class="center">
+                    I am systems and low level software engineer with focus on 3D graphics, operating systems, mazes, embedded programming and unconventional hardware.
+                    I work primarily in C#, C++, 80386 Intel assembly and Java, and have experience with building high performance, minimal dependency tools and engines.
+                    <br><br>
+                    <div class="links">
+                        <a href="mailto:stigl@ireview.games">Email</a>
+                        &nbsp;-&nbsp;
+                        <a href="https://github.com/stigl-cc">Github</a>
+                        &nbsp;-&nbsp;
+                        <a href="http://blog.ireview.games/">Blog</a>
+                    </div>
+                </div>
+                <br><br>
+                <div class="scroll_button_container">
+                    <button id="projects_scroll" class="scroll_button">
+                        <img alt="arrow that scrolls to the next area" class="arrow" src="rsc/arrow.png">
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="spacer_for_projects"></div>
+
+        <!-- Projects -->
+        <div class="section section_expandable">
+            <p class="projects section_title">My Projects</p>
+            <div>
+                Here is a showcase of some of my projects!<br><br>
+            </div>
+            <div class="project_list">
+                <div class="project">
+                    <p class="project_name">Software Wireframe Engine - </p>
+                    <a class="project_link" href="https://github.com/stigl-cc/engine">link</a><br>
+                    <hr/>
+                    <p class="project_description">
+                        Lightweight C++ 3D wireframe rasterizing engine with minimal overhead scripting interface using shared objects,
+                        in-software rendering pipeline and a basic dependency-free OBJ mesh loader.
+                        The only dependencies are OpenAL for audio and Xlib for video output and input capture; includes Blender extension for scene design.
+                    </p>
+
+                    <img class="project_image" alt="example showing a simple car model wireframe in the engine" src="rsc/project_engine_example.png">
+                </div>
+
+                <div class="project">
+                    <p class="project_name">OpenCL Raytracer - </p>
+                    <a class="project_link" href="https://github.com/stigl-cc/RayTracer">link</a>
+                    <hr/>
+                    <p class="project_description">
+                        A demo C++/OpenCL C path tracer featuring the Möller-Trumbore ray-triangle intersection algorithm to render beautiful infinetly reflective scenes,
+                        each ray being able to reflect dozens of times based on the user configuration.
+                        It currently does not account for light source calculation and only mixes color of the individual triangles(colors of which are pseudo randomly generated).
+                    </p>
+                    <img class="project_image" alt="output of the raytracer showing reflective cone in a larger reflective cylinder" src="rsc/project_raytracer_example.png">
+                </div>
+
+                <div class="project">
+                    <p class="project_name">Receipt Maze Generator - </p>
+                    <a class="project_link" href="https://github.com/stigl-cc/Receipt-Maze">link</a>
+                    <hr/>
+                    <p class="project_description">
+                        Maze generator that outputs a randomly generated perfect maze in the Epson ESC/POS format for directly printing with a receipt printer.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
