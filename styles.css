@@ -73,7 +73,7 @@ body {
     justify-content: center;
     font-weight: 450;
     letter-spacing: 0px;
-    
+
 }
 
 .section.section_expandable {
@@ -163,11 +163,38 @@ body {
 
 .project_header {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.project_header_left {
+    float: left;
 }
 
 .project_name {
     display: inline;
     font-weight: 700;
+}
+
+.project_info {
+
+}
+
+.project_technologies {
+    display: flex;
+    gap: 6px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+.project_technology {
+    border-style: solid;
+    border-width: 2px;
+    padding: 1px 3px 1px 3px;
+    color: var(--text-color);
+    background-color: var(--background-inv-color);
+    display: inline;
 }
 
 .project_link {
